@@ -11,3 +11,5 @@ research/
 *.egg
 build/
 dist/
+# Local secrets
+.env
